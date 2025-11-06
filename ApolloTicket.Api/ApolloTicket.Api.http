@@ -1,0 +1,6 @@
+@ApolloTicket.Api_HostAddress = http://localhost:5049
+
+GET {{ApolloTicket.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
